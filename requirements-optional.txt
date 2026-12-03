@@ -1,0 +1,2 @@
+# Native desktop notifications for alerts (the tool works without it)
+plyer>=2.1

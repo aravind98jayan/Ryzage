@@ -1,0 +1,9 @@
+-r requirements.txt
+PySide6-Essentials>=6.6   # core, GUI and widget APIs without the full WebEngine/PDF bundle
+PySide6-Addons>=6.6       # Qt OpenGL widgets for the high-refresh GPU hash stream
+# Secure storage of the VirusTotal key (Windows Credential Manager / Secret Service);
+# without it the key is kept for the current session only.
+keyring>=24.0
+send2trash>=1.8
+# Memory/CPU/thread readings for the render benchmark (packaging/render_bench.py); the app itself does not use it.
+psutil>=5.9
